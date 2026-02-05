@@ -31,6 +31,10 @@ cache/
 #GGUF
 *.gguf
 
+# Model weights (too large for GitHub/LFS in many cases)
+DeepSeek-R1-Distill-Qwen-1.5B/
+*.safetensors
+
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
